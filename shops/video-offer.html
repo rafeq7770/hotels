@@ -12,8 +12,17 @@
   .wrap{max-width:760px;margin:0 auto;padding:28px 20px 56px}
   h1{font-size:clamp(26px,6vw,40px);line-height:1.25;margin:0 0 6px}
   .fact{color:var(--gold);font-weight:700;font-size:clamp(17px,4vw,21px);margin:0 0 18px}
-  .intro{font-size:clamp(16px,3.6vw,19px);margin:0 0 32px}
-  h2{font-size:clamp(19px,4.4vw,24px);margin:34px 0 12px}
+  .intro{font-size:clamp(16px,3.6vw,19px);margin:0 0 12px}
+  .promise{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px;padding:0;list-style:none}
+  .promise li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--muted)}
+  h2{font-size:clamp(19px,4.4vw,24px);margin:34px 0 6px}
+  .sub{color:var(--muted);font-size:15px;margin:0 0 14px}
+  .ba{display:grid;gap:18px}
+  .ba .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .ba figure{margin:0}
+  .ba img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;display:block;background:#000}
+  .ba figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center}
+  .ba .lbl{font-size:12px;letter-spacing:.02em;text-align:center;margin-top:6px;color:var(--gold);font-weight:700}
   .samples{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   .samples figure{margin:0}
   .samples video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
@@ -26,6 +35,15 @@
   ul.prices .val{color:var(--gold);font-weight:700;white-space:nowrap}
   .callout{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:22px 0}
   .callout strong{display:block;margin-bottom:6px}
+  ol.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:10px}
+  ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+  ol.steps li::before{content:counter(s);flex:0 0 28px;height:28px;border-radius:50%;background:var(--gold);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;list-style:none}
+  details summary::-webkit-details-marker{display:none}
+  details summary::before{content:"+";color:var(--gold);font-weight:700;margin-inline-end:8px}
+  details[open] summary::before{content:"–"}
+  details p{margin:10px 0 0;color:#3d352d;font-size:15px}
   .contact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
   .contact a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:1px solid var(--gold)}
   .wa{display:inline-block;margin-top:14px;background:#1f7a3d;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700}
@@ -38,8 +56,26 @@
   <h1>فيديو لمحلك من صورك</h1>
   <p class="fact">من ٦٠٠ جنيه</p>
   <p class="intro">بعمل فيديو عمودي لمحلك أو مطعمك من صور المكان نفسه، من غير كاميرا ومن غير زيارة. تبعتلي صور محلك أو لينك صفحتك، وأنا أطلع الفيديو جاهز للنشر.</p>
+  <ul class="promise">
+    <li>من غير تصوير</li>
+    <li>من غير زيارة</li>
+    <li>جاهز للنشر في ٤٨ ساعة</li>
+  </ul>
 
-  <h2>شغل اتعمل من صور الأماكن</h2>
+  <h2>من صورة على صفحتك لفيلم قصير</h2>
+  <p class="sub">دي صورة من صور المكان زي ما هي على النت، وجنبها نفس الصورة وهي بقت جزء من الفيديو.</p>
+  <div class="ba">
+    <div class="pair">
+      <figure><img src="ba-duchess-before.jpg" alt="صورة أصلية لمطعم Duchess" loading="lazy"><figcaption class="lbl">الصورة الأصلية</figcaption></figure>
+      <figure><img src="ba-duchess-after.jpg" alt="نفس الصورة داخل فيديو Duchess" loading="lazy"><figcaption class="lbl">اللي طلع منها</figcaption></figure>
+    </div>
+    <div class="pair">
+      <figure><img src="ba-itsyu-before.jpg" alt="صورة أصلية لمطعم Yu" loading="lazy"><figcaption class="lbl">الصورة الأصلية</figcaption></figure>
+      <figure><img src="ba-itsyu-after.jpg" alt="نفس الصورة داخل فيديو Yu" loading="lazy"><figcaption class="lbl">اللي طلع منها</figcaption></figure>
+    </div>
+  </div>
+
+  <h2>شغل كامل من صور الأماكن</h2>
   <div class="samples">
     <figure>
       <video src="duchess.mp4" poster="duchess-still.jpg" controls muted playsinline preload="metadata"></video>
@@ -51,6 +87,13 @@
     </figure>
   </div>
   <p class="note">النماذج دي غير مدفوعة، واتعملت من صور الأماكن المنشورة على صفحاتها.</p>
+
+  <h2>بيشتغل إزاي</h2>
+  <ol class="steps">
+    <li>تبعت صور محلك على الواتساب.</li>
+    <li>توصلك النسخة الأولى في ٤٨ ساعة.</li>
+    <li>تعدّل وتستلم الجاهز للنشر.</li>
+  </ol>
 
   <h2>السعر واضح من الأول</h2>
   <ul class="prices">
@@ -64,6 +107,16 @@
     <strong>تسليم في ٤٨ ساعة</strong>
     الفيديو بيوصلك في ٤٨ ساعة من أول رسالة. مش محتاج تصوير: بستخدم صورك المنشورة على الموقع أو الصفحة، وبتشوف النسخة الأولى وتطلب تعديلاتك قبل التسليم.
   </div>
+
+  <h2>أسئلة بتتكرر</h2>
+  <details>
+    <summary>«مش عندي صور حلوة»</summary>
+    <p>مش محتاج. بنشتغل على الصور اللي عندك على الموبايل أو المنشورة على صفحتك، وبنختار أحسنها وأنا أظبط القص والنور والكلام. الصور العادية بتطلع حلوة في الفيديو أكتر مما تتوقع.</p>
+  </details>
+  <details>
+    <summary>«مش فاضي أصور»</summary>
+    <p>مفيش تصوير خالص. مفيش كاميرا، مفيش زيارة، مفيش مواعيد. تبعت الصور من مكانك على الواتساب وأنا أعمل الباقي.</p>
+  </details>
 
   <h2>تكلم معايا</h2>
   <div class="contact">
