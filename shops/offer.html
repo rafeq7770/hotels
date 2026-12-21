@@ -1,78 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>فيديو لمحلك من صورك — رفيق</title>
-<meta name="description" content="فيديو عمودي لمحلك أو مطعمك من صور المكان نفسه، من غير كاميرا ومن غير زيارة. الفيديو الواحد ٦٠٠ جنيه.">
+<title>رسائل واتساب — رفيق</title>
 <style>
-  :root{--ink:#16110c;--muted:#6b625a;--gold:#a8802f;--line:#e6e0d8;--bg:#faf7f2;--card:#fff}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7}
-  .wrap{max-width:760px;margin:0 auto;padding:28px 20px 56px}
-  h1{font-size:clamp(26px,6vw,40px);line-height:1.25;margin:0 0 6px}
-  .fact{color:var(--gold);font-weight:700;font-size:clamp(17px,4vw,21px);margin:0 0 18px}
-  .intro{font-size:clamp(16px,3.6vw,19px);margin:0 0 32px}
-  h2{font-size:clamp(19px,4.4vw,24px);margin:34px 0 12px}
-  .samples{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .samples figure{margin:0}
-  .samples video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000;display:block}
-  .samples figcaption{font-size:14px;color:var(--muted);margin-top:6px;text-align:center}
-  .note{font-size:14px;color:var(--muted);margin:10px 0 0}
-  ul.prices{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
-  ul.prices li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
-  ul.prices .name{font-weight:700}
-  ul.prices .detail{display:block;font-weight:400;font-size:14px;color:var(--muted)}
-  ul.prices .val{color:var(--gold);font-weight:700;white-space:nowrap}
-  .callout{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:22px 0}
-  .callout strong{display:block;margin-bottom:6px}
-  .contact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
-  .contact a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:1px solid var(--gold)}
-  .wa{display:inline-block;margin-top:14px;background:#1f7a3d;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700}
-  footer{margin-top:34px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
-  @media (max-width:420px){.samples{grid-template-columns:1fr}}
+  :root { color-scheme: light; }
+  body { margin:0; background:#f4f5f7; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif; color:#111; }
+  header { background:#0b1f3a; color:#fff; padding:22px 18px; }
+  header h1 { margin:0 0 6px; font-size:20px; }
+  header p { margin:0; font-size:14px; opacity:.85; line-height:1.5; }
+  ul { list-style:none; margin:0; padding:14px; display:grid; gap:12px; }
+  .card { background:#fff; border-radius:14px; padding:14px 16px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  .who { display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+  .who strong { font-size:16px; }
+  .who span { font-size:13px; color:#666; }
+  .num { font-size:13px; color:#444; margin:4px 0 10px; direction:ltr; text-align:right; }
+  .btn { display:block; text-align:center; background:#25D366; color:#062b16; font-weight:700;
+          text-decoration:none; padding:12px; border-radius:10px; font-size:15px; }
+  .vid { font-size:11px; color:#8a8f98; margin-top:8px; word-break:break-all; direction:ltr; text-align:left; }
+  footer { padding:8px 18px 26px; font-size:12px; color:#777; }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <h1>فيديو لمحلك من صورك</h1>
-  <p class="fact">من ٦٠٠ جنيه</p>
-  <p class="intro">بعمل فيديو عمودي لمحلك أو مطعمك من صور المكان نفسه، من غير كاميرا ومن غير زيارة. تبعتلي صور محلك أو لينك صفحتك، وأنا أطلع الفيديو جاهز للنشر.</p>
-
-  <h2>شغل اتعمل من صور الأماكن</h2>
-  <div class="samples">
-    <figure>
-      <video src="duchess-sample.mp4" poster="duchess-poster.jpg" controls muted playsinline preload="metadata"></video>
-      <figcaption>Duchess — مطعم</figcaption>
-    </figure>
-    <figure>
-      <video src="itsyu-sample.mp4" poster="itsyu-poster.jpg" controls muted playsinline preload="metadata"></video>
-      <figcaption>Yu — مطعم</figcaption>
-    </figure>
-  </div>
-  <p class="note">النماذج دي غير مدفوعة، واتعملت من صور الأماكن المنشورة على صفحاتها.</p>
-
-  <h2>السعر واضح من الأول</h2>
-  <ul class="prices">
-    <li><span class="name">فيديو واحد<span class="detail">من صور محلك، عمودي 1080 في 1920، جاهز للريلز والستوري</span></span><span class="val">٦٠٠ جنيه</span></li>
-    <li><span class="name">أربعة فيديوهات في الشهر<span class="detail">محل صغير</span></span><span class="val">١٥٠٠ جنيه</span></li>
-    <li><span class="name">أربعة فيديوهات في الشهر<span class="detail">محل متوسط</span></span><span class="val">٢٠٠٠ جنيه</span></li>
-    <li><span class="name">أربعة فيديوهات في الشهر<span class="detail">مطعم أو فندق</span></span><span class="val">٣٥٠٠ جنيه</span></li>
-  </ul>
-
-  <div class="callout">
-    <strong>تسليم في ٤٨ ساعة</strong>
-    الفيديو بيوصلك في ٤٨ ساعة من أول رسالة. مش محتاج تصوير: بستخدم صورك المنشورة على الموقع أو الصفحة، وبتشوف النسخة الأولى وتطلب تعديلاتك قبل التسليم.
-  </div>
-
-  <h2>تكلم معايا</h2>
-  <div class="contact">
-    <div>واتساب: <a href="https://wa.me/201213913507">01213913507</a></div>
-    <div>الإيميل: <a href="mailto:rafeq269@gmail.com">rafeq269@gmail.com</a></div>
-    <a class="wa" href="https://wa.me/201213913507?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D9%84%D9%85%D8%AD%D9%84%D9%8A">افتح واتساب وابعت صور محلك</a>
-  </div>
-
-  <footer>الأسعار بالجنيه المصري. مفيش أي التزام شهري: الفيديو الواحد لوحده، والباكج الشهري لو حبيت تكمل.</footer>
-</div>
+<header>
+  <h1>فيديوهات رفيق — قائمة الواتساب</h1>
+  <p>كل زرار يفتح محادثة واتساب مع الرقم المكتوب، والرسالة جاهزة فيها رابط الفيديو والسعر. الأرقام كلها متأكد منها من صفحاتهم.</p>
+</header>
+<ul>
+    <li class="card">
+      <div class="who"><strong>Casablanca Hotel Cairo</strong><span>القاهرة</span></div>
+      <div class="num">01067813421</div>
+      <a class="btn" href="https://wa.me/201067813421?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%A3%D9%86%D8%A7+%D8%B1%D9%81%D9%8A%D9%82.+%D8%B9%D9%85%D9%84%D8%AA+%D9%84%D9%83%D9%85+%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%82%D8%B5%D9%8A%D8%B1+%D9%85%D9%86+%D8%B5%D9%88%D8%B1+%D9%83%D8%A7%D8%B2%D8%A7%D8%A8%D9%84%D8%A7%D9%86%D9%83%D8%A7+%D8%A7%D9%84%D9%84%D9%8A+%D8%B9%D9%84%D9%89+%D8%A7%D9%84%D9%86%D8%AA%3A%0Ahttps%3A%2F%2Frafeq7770.github.io%2Fvideos%2Fcasablanca-hotel.mp4%0A%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%A1%D9%A5+%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%D8%8C+%D8%B7%D9%88%D9%84%D9%8A%D8%8C+%D9%8A%D9%86%D9%81%D8%B9+%D8%B3%D8%AA%D9%88%D8%B1%D9%8A+%D8%A3%D9%88+%D8%B1%D9%8A%D9%84%D8%B2.%0A%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9+%D8%A7%D9%84%D9%84%D9%8A+%D8%B9%D9%84%D9%89+%D8%B5%D9%81%D8%AD%D8%AA%D9%83%D9%85+%D9%85%D9%86+%D8%BA%D9%8A%D8%B1+%D8%B9%D9%84%D8%A7%D9%85%D8%A9+%C2%AB%D9%86%D9%85%D9%88%D8%B0%D8%AC%D8%8C+%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%84%D9%85%D8%AD%D9%84%D9%83%C2%BB+%D8%A8%D9%80%D9%A6%D9%A0%D9%A0+%D8%AC%D9%86%D9%8A%D9%87%D8%8C%0A%D8%A3%D9%88+%D9%A3%D9%A5%D9%A0%D9%A0+%D8%AC%D9%86%D9%8A%D9%87+%D9%81%D9%8A+%D8%A7%D9%84%D8%B4%D9%87%D8%B1+%D9%84%D8%A3%D8%B1%D8%A8%D8%B9+%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA.%0A%D9%84%D9%88+%D9%85%D8%B4+%D8%B9%D8%A7%D9%8A%D8%B2%D9%8A%D9%86%D8%8C+%D9%82%D9%88%D9%84%D9%88%D8%A7+%D9%84%D9%8A+%D9%88%D8%A3%D9%86%D8%A7+%D9%85%D8%B4+%D9%87%D8%A8%D8%B9%D8%AA+%D8%AA%D8%A7%D9%86%D9%8A.%0A%D8%B1%D9%81%D9%8A%D9%82+%E2%80%94+%D9%A0%D9%A1%D9%A2%D9%A1%D9%A3%D9%A9%D9%A1%D9%A3%D9%A5%D9%A0%D9%A7">افتح واتساب والرسالة مكتوبة</a>
+      <div class="vid">https://rafeq7770.github.io/hotels/shops/casablanca-hotel.mp4</div>
+    </li>
+    <li class="card">
+      <div class="who"><strong>Palacio Pyramids Hotel</strong><span>الجيزة</span></div>
+      <div class="num">01202225119</div>
+      <a class="btn" href="https://wa.me/201202225119?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%A3%D9%86%D8%A7+%D8%B1%D9%81%D9%8A%D9%82.+%D8%B9%D9%85%D9%84%D8%AA+%D9%84%D9%83%D9%85+%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%82%D8%B5%D9%8A%D8%B1+%D9%85%D9%86+%D8%B5%D9%88%D8%B1+%D8%A8%D9%84%D8%A7%D8%B3%D9%8A%D9%88+%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2+%D8%A7%D9%84%D9%84%D9%8A+%D8%B9%D9%84%D9%89+%D8%A7%D9%84%D9%86%D8%AA%3A%0Ahttps%3A%2F%2Frafeq7770.github.io%2Fvideos%2Fpalacio-pyramids.mp4%0A%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%A1%D9%A5+%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%D8%8C+%D8%B7%D9%88%D9%84%D9%8A%D8%8C+%D9%8A%D9%86%D9%81%D8%B9+%D8%B3%D8%AA%D9%88%D8%B1%D9%8A+%D8%A3%D9%88+%D8%B1%D9%8A%D9%84%D8%B2.%0A%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9+%D8%A7%D9%84%D9%84%D9%8A+%D8%B9%D9%84%D9%89+%D8%B5%D9%81%D8%AD%D8%AA%D9%83%D9%85+%D9%85%D9%86+%D8%BA%D9%8A%D8%B1+%D8%B9%D9%84%D8%A7%D9%85%D8%A9+%C2%AB%D9%86%D9%85%D9%88%D8%B0%D8%AC%D8%8C+%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%84%D9%85%D8%AD%D9%84%D9%83%C2%BB+%D8%A8%D9%80%D9%A6%D9%A0%D9%A0+%D8%AC%D9%86%D9%8A%D9%87%D8%8C%0A%D8%A3%D9%88+%D9%A3%D9%A5%D9%A0%D9%A0+%D8%AC%D9%86%D9%8A%D9%87+%D9%81%D9%8A+%D8%A7%D9%84%D8%B4%D9%87%D8%B1+%D9%84%D8%A3%D8%B1%D8%A8%D8%B9+%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA.%0A%D9%84%D9%88+%D9%85%D8%B4+%D8%B9%D8%A7%D9%8A%D8%B2%D9%8A%D9%86%D8%8C+%D9%82%D9%88%D9%84%D9%88%D8%A7+%D9%84%D9%8A+%D9%88%D8%A3%D9%86%D8%A7+%D9%85%D8%B4+%D9%87%D8%A8%D8%B9%D8%AA+%D8%AA%D8%A7%D9%86%D9%8A.%0A%D8%B1%D9%81%D9%8A%D9%82+%E2%80%94+%D9%A0%D9%A1%D9%A2%D9%A1%D9%A3%D9%A9%D9%A1%D9%A3%D9%A5%D9%A0%D9%A7">افتح واتساب والرسالة مكتوبة</a>
+      <div class="vid">https://rafeq7770.github.io/hotels/shops/palacio-pyramids.mp4</div>
+    </li>
+    <li class="card">
+      <div class="who"><strong>Romance Hotel</strong><span>الإسكندرية</span></div>
+      <div class="num">01154085971</div>
+      <a class="btn" href="https://wa.me/201154085971?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%A3%D9%86%D8%A7+%D8%B1%D9%81%D9%8A%D9%82.+%D8%B9%D9%85%D9%84%D8%AA+%D9%84%D9%83%D9%85+%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%82%D8%B5%D9%8A%D8%B1+%D9%85%D9%86+%D8%B5%D9%88%D8%B1+%D8%B1%D9%88%D9%85%D8%A7%D9%86%D8%B3+%D8%A7%D9%84%D9%84%D9%8A+%D8%B9%D9%84%D9%89+%D8%A7%D9%84%D9%86%D8%AA%3A%0Ahttps%3A%2F%2Frafeq7770.github.io%2Fvideos%2Fromance-alexandria.mp4%0A%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%A1%D9%A5+%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%D8%8C+%D8%B7%D9%88%D9%84%D9%8A%D8%8C+%D9%8A%D9%86%D9%81%D8%B9+%D8%B3%D8%AA%D9%88%D8%B1%D9%8A+%D8%A3%D9%88+%D8%B1%D9%8A%D9%84%D8%B2.%0A%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9+%D8%A7%D9%84%D9%84%D9%8A+%D8%B9%D9%84%D9%89+%D8%B5%D9%81%D8%AD%D8%AA%D9%83%D9%85+%D9%85%D9%86+%D8%BA%D9%8A%D8%B1+%D8%B9%D9%84%D8%A7%D9%85%D8%A9+%C2%AB%D9%86%D9%85%D9%88%D8%B0%D8%AC%D8%8C+%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%84%D9%85%D8%AD%D9%84%D9%83%C2%BB+%D8%A8%D9%80%D9%A6%D9%A0%D9%A0+%D8%AC%D9%86%D9%8A%D9%87%D8%8C%0A%D8%A3%D9%88+%D9%A3%D9%A5%D9%A0%D9%A0+%D8%AC%D9%86%D9%8A%D9%87+%D9%81%D9%8A+%D8%A7%D9%84%D8%B4%D9%87%D8%B1+%D9%84%D8%A3%D8%B1%D8%A8%D8%B9+%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA.%0A%D9%84%D9%88+%D9%85%D8%B4+%D8%B9%D8%A7%D9%8A%D8%B2%D9%8A%D9%86%D8%8C+%D9%82%D9%88%D9%84%D9%88%D8%A7+%D9%84%D9%8A+%D9%88%D8%A3%D9%86%D8%A7+%D9%85%D8%B4+%D9%87%D8%A8%D8%B9%D8%AA+%D8%AA%D8%A7%D9%86%D9%8A.%0A%D8%B1%D9%81%D9%8A%D9%82+%E2%80%94+%D9%A0%D9%A1%D9%A2%D9%A1%D9%A3%D9%A9%D9%A1%D9%A3%D9%A5%D9%A0%D9%A7">افتح واتساب والرسالة مكتوبة</a>
+      <div class="vid">https://rafeq7770.github.io/hotels/shops/romance-alexandria.mp4</div>
+    </li>
+    <li class="card">
+      <div class="who"><strong>Kemet Boutique Hotel</strong><span>الجيزة</span></div>
+      <div class="num">01097896177</div>
+      <a class="btn" href="https://wa.me/201097896177?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%A3%D9%86%D8%A7+%D8%B1%D9%81%D9%8A%D9%82.+%D8%B9%D9%85%D9%84%D8%AA+%D9%84%D9%83%D9%85+%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%82%D8%B5%D9%8A%D8%B1+%D9%85%D9%86+%D8%B5%D9%88%D8%B1+%D9%83%D9%8A%D9%85%D9%8A%D8%AA+%D8%A8%D9%88%D8%AA%D9%8A%D9%83+%D8%A7%D9%84%D9%84%D9%8A+%D8%B9%D9%84%D9%89+%D8%A7%D9%84%D9%86%D8%AA%3A%0Ahttps%3A%2F%2Frafeq7770.github.io%2Fvideos%2Fkemet-boutique.mp4%0A%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%A1%D9%A5+%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%D8%8C+%D8%B7%D9%88%D9%84%D9%8A%D8%8C+%D9%8A%D9%86%D9%81%D8%B9+%D8%B3%D8%AA%D9%88%D8%B1%D9%8A+%D8%A3%D9%88+%D8%B1%D9%8A%D9%84%D8%B2.%0A%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9+%D8%A7%D9%84%D9%84%D9%8A+%D8%B9%D9%84%D9%89+%D8%B5%D9%81%D8%AD%D8%AA%D9%83%D9%85+%D9%85%D9%86+%D8%BA%D9%8A%D8%B1+%D8%B9%D9%84%D8%A7%D9%85%D8%A9+%C2%AB%D9%86%D9%85%D9%88%D8%B0%D8%AC%D8%8C+%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%84%D9%85%D8%AD%D9%84%D9%83%C2%BB+%D8%A8%D9%80%D9%A6%D9%A0%D9%A0+%D8%AC%D9%86%D9%8A%D9%87%D8%8C%0A%D8%A3%D9%88+%D9%A3%D9%A5%D9%A0%D9%A0+%D8%AC%D9%86%D9%8A%D9%87+%D9%81%D9%8A+%D8%A7%D9%84%D8%B4%D9%87%D8%B1+%D9%84%D8%A3%D8%B1%D8%A8%D8%B9+%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA.%0A%D9%84%D9%88+%D9%85%D8%B4+%D8%B9%D8%A7%D9%8A%D8%B2%D9%8A%D9%86%D8%8C+%D9%82%D9%88%D9%84%D9%88%D8%A7+%D9%84%D9%8A+%D9%88%D8%A3%D9%86%D8%A7+%D9%85%D8%B4+%D9%87%D8%A8%D8%B9%D8%AA+%D8%AA%D8%A7%D9%86%D9%8A.%0A%D8%B1%D9%81%D9%8A%D9%82+%E2%80%94+%D9%A0%D9%A1%D9%A2%D9%A1%D9%A3%D9%A9%D9%A1%D9%A3%D9%A5%D9%A0%D9%A7">افتح واتساب والرسالة مكتوبة</a>
+      <div class="vid">https://rafeq7770.github.io/hotels/shops/kemet-boutique.mp4</div>
+    </li>
+    <li class="card">
+      <div class="who"><strong>Eastern Al Montazah Hotel</strong><span>الإسكندرية</span></div>
+      <div class="num">01125755000</div>
+      <a class="btn" href="https://wa.me/201125755000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%A3%D9%86%D8%A7+%D8%B1%D9%81%D9%8A%D9%82.+%D8%B9%D9%85%D9%84%D8%AA+%D9%84%D9%83%D9%85+%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%82%D8%B5%D9%8A%D8%B1+%D9%85%D9%86+%D8%B5%D9%88%D8%B1+%D8%A5%D9%8A%D8%B3%D8%AA%D8%B1%D9%86+%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87+%D8%A7%D9%84%D9%84%D9%8A+%D8%B9%D9%84%D9%89+%D8%A7%D9%84%D9%86%D8%AA%3A%0Ahttps%3A%2F%2Frafeq7770.github.io%2Fvideos%2Feastern-al-montazah.mp4%0A%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%A1%D9%A5+%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%D8%8C+%D8%B7%D9%88%D9%84%D9%8A%D8%8C+%D9%8A%D9%86%D9%81%D8%B9+%D8%B3%D8%AA%D9%88%D8%B1%D9%8A+%D8%A3%D9%88+%D8%B1%D9%8A%D9%84%D8%B2.%0A%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9+%D8%A7%D9%84%D9%84%D9%8A+%D8%B9%D9%84%D9%89+%D8%B5%D9%81%D8%AD%D8%AA%D9%83%D9%85+%D9%85%D9%86+%D8%BA%D9%8A%D8%B1+%D8%B9%D9%84%D8%A7%D9%85%D8%A9+%C2%AB%D9%86%D9%85%D9%88%D8%B0%D8%AC%D8%8C+%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%84%D9%85%D8%AD%D9%84%D9%83%C2%BB+%D8%A8%D9%80%D9%A6%D9%A0%D9%A0+%D8%AC%D9%86%D9%8A%D9%87%D8%8C%0A%D8%A3%D9%88+%D9%A3%D9%A5%D9%A0%D9%A0+%D8%AC%D9%86%D9%8A%D9%87+%D9%81%D9%8A+%D8%A7%D9%84%D8%B4%D9%87%D8%B1+%D9%84%D8%A3%D8%B1%D8%A8%D8%B9+%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA.%0A%D9%84%D9%88+%D9%85%D8%B4+%D8%B9%D8%A7%D9%8A%D8%B2%D9%8A%D9%86%D8%8C+%D9%82%D9%88%D9%84%D9%88%D8%A7+%D9%84%D9%8A+%D9%88%D8%A3%D9%86%D8%A7+%D9%85%D8%B4+%D9%87%D8%A8%D8%B9%D8%AA+%D8%AA%D8%A7%D9%86%D9%8A.%0A%D8%B1%D9%81%D9%8A%D9%82+%E2%80%94+%D9%A0%D9%A1%D9%A2%D9%A1%D9%A3%D9%A9%D9%A1%D9%A3%D9%A5%D9%A0%D9%A7">افتح واتساب والرسالة مكتوبة</a>
+      <div class="vid">https://rafeq7770.github.io/hotels/shops/eastern-al-montazah.mp4</div>
+    </li>
+    <li class="card">
+      <div class="who"><strong>Saray Pyramids &amp; Museum View</strong><span>الجيزة</span></div>
+      <div class="num">01070104708</div>
+      <a class="btn" href="https://wa.me/201070104708?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%A3%D9%86%D8%A7+%D8%B1%D9%81%D9%8A%D9%82.+%D8%B9%D9%85%D9%84%D8%AA+%D9%84%D9%83%D9%85+%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%82%D8%B5%D9%8A%D8%B1+%D9%85%D9%86+%D8%B5%D9%88%D8%B1+%D8%B3%D8%B1%D8%A7%D9%8A+%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2+%D8%A7%D9%84%D9%84%D9%8A+%D8%B9%D9%84%D9%89+%D8%A7%D9%84%D9%86%D8%AA%3A%0Ahttps%3A%2F%2Frafeq7770.github.io%2Fvideos%2Fsaray-pyramids.mp4%0A%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%A1%D9%A5+%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%D8%8C+%D8%B7%D9%88%D9%84%D9%8A%D8%8C+%D9%8A%D9%86%D9%81%D8%B9+%D8%B3%D8%AA%D9%88%D8%B1%D9%8A+%D8%A3%D9%88+%D8%B1%D9%8A%D9%84%D8%B2.%0A%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9+%D8%A7%D9%84%D9%84%D9%8A+%D8%B9%D9%84%D9%89+%D8%B5%D9%81%D8%AD%D8%AA%D9%83%D9%85+%D9%85%D9%86+%D8%BA%D9%8A%D8%B1+%D8%B9%D9%84%D8%A7%D9%85%D8%A9+%C2%AB%D9%86%D9%85%D9%88%D8%B0%D8%AC%D8%8C+%D9%81%D9%8A%D8%AF%D9%8A%D9%88+%D9%84%D9%85%D8%AD%D9%84%D9%83%C2%BB+%D8%A8%D9%80%D9%A6%D9%A0%D9%A0+%D8%AC%D9%86%D9%8A%D9%87%D8%8C%0A%D8%A3%D9%88+%D9%A3%D9%A5%D9%A0%D9%A0+%D8%AC%D9%86%D9%8A%D9%87+%D9%81%D9%8A+%D8%A7%D9%84%D8%B4%D9%87%D8%B1+%D9%84%D8%A3%D8%B1%D8%A8%D8%B9+%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA.%0A%D9%84%D9%88+%D9%85%D8%B4+%D8%B9%D8%A7%D9%8A%D8%B2%D9%8A%D9%86%D8%8C+%D9%82%D9%88%D9%84%D9%88%D8%A7+%D9%84%D9%8A+%D9%88%D8%A3%D9%86%D8%A7+%D9%85%D8%B4+%D9%87%D8%A8%D8%B9%D8%AA+%D8%AA%D8%A7%D9%86%D9%8A.%0A%D8%B1%D9%81%D9%8A%D9%82+%E2%80%94+%D9%A0%D9%A1%D9%A2%D9%A1%D9%A3%D9%A9%D9%A1%D9%A3%D9%A5%D9%A0%D9%A7">افتح واتساب والرسالة مكتوبة</a>
+      <div class="vid">https://rafeq7770.github.io/hotels/shops/saray-pyramids.mp4</div>
+    </li>
+</ul>
+<footer>رفيق — فيديوهات قصيرة للمحلات والفنادق</footer>
 </body>
 </html>
